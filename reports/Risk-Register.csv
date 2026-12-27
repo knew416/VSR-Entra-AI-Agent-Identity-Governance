@@ -1,0 +1,8 @@
+RiskID,Risk,Priority,Finding,RecommendedAction,EvidenceType
+R01,Missing technical owner,High,One simulated Expense Agent ownership gap,Monitor owner counts and route findings for remediation,Simulation
+R02,Missing business sponsor,High,All five sponsors assigned,Verify sponsor accountability during lifecycle reviews,Manual portal review
+R03,Excessive effective permissions,High,Not fully assessed; Invoice blueprint grants empty,Review direct and inherited grants roles and groups,Partial assessment
+R04,Incorrect blueprint relationship,Medium,Independent single-instance blueprints retained; new Compliance Agent linked correctly,Validate instance mode and parent identifier at provisioning,Live tenant
+R05,Dormancy,Medium,New test identities; Invoice blueprint showed no sign-in activity,Track actual runtime usage and review inactive identities,Partial assessment
+R06,Unauthorized reactivation,High,Potential risk; status transition validated,Require approval and review administrative logs,Live lifecycle test
+R07,Incomplete inventory coverage,High,Five portal and Graph identities reconcile,Check traditional service principals and agent registry coverage,Live count reconciliation

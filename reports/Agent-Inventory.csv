@@ -1,0 +1,6 @@
+AgentName,Enabled,BlueprintAlias,InstanceMode,OwnerCount,SponsorAssigned,Evidence
+VSR Finance Agent Blueprint,True,Finance,Multi-instance,1,Yes,Sanitized lab observations
+VSR Invoice Agent,True,Invoice,Single-instance,1,Yes,Sanitized lab observations
+VSR Expense Agent,True,Expense,Single-instance,1,Yes,Sanitized lab observations
+VSR Royalty Agent,True,Royalty,Single-instance,1,Yes,Sanitized lab observations after reactivation
+VSR Finance Compliance Agent,True,Finance,Multi-instance,1,Yes,Sanitized lab observations
